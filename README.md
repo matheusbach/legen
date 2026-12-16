@@ -24,6 +24,12 @@ LeGen works on Google Colab, using their computing power to do the work. Aceess 
 
  <a href='https://colab.research.google.com/github/matheusbach/legen/blob/main/legen.ipynb' style='padding-left: 0.5rem;'><img src='https://colab.research.google.com/assets/colab-badge.svg' alt='Google Colab'></a>
 
+## Run in your browser
+
+Upload a video/audio file or pass a URL and get timed `.srt`/`.txt` files, translated subtitles, and an optional captioned MP4 with nothing installed. You can [run LeGen in your browser](https://socialistic.ai/en/skill/legen-3cbd94?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=hyperlink) directly (note: `--diarize` is slower on CPU for long lectures, `--translate pt_BR` must be `pt` for Google Translate, and `--tltw` / Gemini translation require a Gemini API key).
+
+[![Try LeGen Subtitle Studio on Socialistic](https://socialistic.ai/api/embed/legen-3cbd94?lang=en)](https://socialistic.ai/en/skill/legen-3cbd94?utm_source=github&utm_medium=readme&utm_campaign=20261209-audio-transcription&utm_content=badge)
+
 ## Install
 
 ### Using uv (recommended)
